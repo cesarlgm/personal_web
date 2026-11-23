@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A school building and a rising path toward the sun">
+<title>A school building and a rising path toward the sun</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><polygon points="70,150 145,104 220,150" fill="#ffffff"/><rect x="82" y="150" width="126" height="102" fill="#ffffff"/>
+<g fill="#e5491d"><rect x="132" y="200" width="26" height="52" rx="3"/><rect x="96" y="166" width="24" height="22" rx="3"/><rect x="170" y="166" width="24" height="22" rx="3"/><rect x="96" y="206" width="24" height="22" rx="3"/><rect x="170" y="206" width="24" height="22" rx="3"/></g>
+<line x1="145" y1="104" x2="145" y2="70" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/><polygon points="147,70 172,78 147,86" fill="#f6b49d"/>
+<path d="M236,244 C270,236 284,200 296,170 S314,124 322,108" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 15"/>
+<circle cx="318" cy="78" r="20" fill="#f6b49d"/>
+</svg>

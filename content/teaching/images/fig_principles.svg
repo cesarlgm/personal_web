@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="An open textbook beside a stack of coins">
+<title>An open textbook beside a stack of coins</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><path d="M74,128 Q118,112 160,132 V236 Q118,216 74,232 Z" fill="#ffffff"/><path d="M246,128 Q202,112 160,132 V236 Q202,216 246,232 Z" fill="#ffffff"/>
+<g stroke="#e5491d" stroke-width="5" stroke-linecap="round"><line x1="88" y1="148" x2="146" y2="156"/><line x1="88" y1="168" x2="146" y2="176"/><line x1="88" y1="188" x2="136" y2="195"/><line x1="174" y1="156" x2="232" y2="148"/><line x1="174" y1="176" x2="232" y2="168"/><line x1="174" y1="196" x2="222" y2="189"/></g>
+<ellipse cx="300" cy="240" rx="30" ry="10" fill="#f6b49d" stroke="#e5491d" stroke-width="3"/><ellipse cx="300" cy="224" rx="30" ry="10" fill="#f6b49d" stroke="#e5491d" stroke-width="3"/><ellipse cx="300" cy="208" rx="30" ry="10" fill="#f6b49d" stroke="#e5491d" stroke-width="3"/><ellipse cx="300" cy="192" rx="30" ry="10" fill="#f6b49d" stroke="#e5491d" stroke-width="3"/><ellipse cx="300" cy="176" rx="30" ry="10" fill="#f6b49d" stroke="#e5491d" stroke-width="3"/>
+<circle cx="300" cy="124" r="24" fill="#ffffff"/><text x="300" y="134" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#e5491d">$</text>
+</svg>

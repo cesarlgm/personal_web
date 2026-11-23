@@ -3,90 +3,116 @@ title:
 summary: Taught at University of Edinburgh, Boston University and University of Costa Rica
 ---
 
-## Teaching Experience ##
-<hr>
+<div class="universal-wrapper not-prose rp tp">
 
+<header class="rp-intro">
+  <h1 class="rp-intro-title">Teaching</h1>
+  <p class="rp-intro-lede">I have taught labor economics, development economics and econometrics at the University of Edinburgh, Boston University and the University of Costa Rica.</p>
+  <nav class="rp-jump" aria-label="Sections">
+    <a href="#edinburgh">University of Edinburgh</a>
+    <a href="#boston">Boston University</a>
+    <a href="#costa-rica">University of Costa Rica</a>
+  </nav>
+</header>
 
-<div class="universal-wrapper">
-  <div class="media stream-item view-compact">
-      <div class="media-body">
-          <div class="section-subheading article-title mb-0 mt-0"><a href="https://www.ed.ac.uk/economics" target="_blank" rel="noopener">University of Edinburgh</a></div>
-            <div class="article-style">
-              <strong><font  color="#F45050">Instructor</font> </strong><br>
-              <ul>
-                <li>
-                  <u>Applied Labor Economics</u>,  Fall 2023&ndash;Fall 2025  <br> Fourth-year undergraduate elective introducing students to major topics and empirical methods in labor economics. <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://cesarlgm.github.io/documents/teaching/outline_labour_24_25.pdf" target="_blank">Syllabus</a> <a class="btn btn-outline-primary btn-page-header btn-sm" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10112.htm" target="_blank">Class description</a>
-                </li>
-                <li>
-                  <u>Development Economics</u>,  Spring 2024&ndash;Spring 2026  <br> Third-year undergraduate elective introducing students to major topics in development economics. <br> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://cesarlgm.github.io/documents/teaching/ECNM10061_Development_Economics 2024-2025.pdf" target="_blank">Syllabus</a>  <a class="btn btn-outline-primary btn-page-header btn-sm" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10061.htm" target="_blank">Class description</a> 
-                </li>
-                <li>
-                  <u>Honours Dissertation Supervision</u>,  2023&ndash;2026 <br> Supervised dissertation work for fourth-year undergraduate students (year-long course).
-                </li>
-              </ul>
-            <strong><font  color="#F45050">Tutor</font> </strong><br>
-                <ul>
-                  <li>
-                    <u>Essentials of Econometrics</u>,  Fall 2023&ndash;Fall 2025  <br> Tutored for this third-year compulsory undergraduate class in Econometrics. <a class="btn btn-outline-primary btn-page-header btn-sm" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10052.htm" target="_blank">Class description</a>
-                  </li>
-                </ul>
-            </div>
-      </div>
-      <!--<div class="ml-3">
-          <img src="/research/images/idn_image_resized.png" height="84" width="150" alt="The Geography of Women's Opportunity: Evidence from Indonesia" loading="lazy">
-      </div>-->
+<h2 class="rp-section" id="edinburgh"><a href="https://www.ed.ac.uk/economics" target="_blank" rel="noopener">University of Edinburgh</a></h2>
+
+<div class="rp-wip-grid">
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_labor.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Instructor</span><span class="rp-badge">4th-year undergraduate elective</span><span class="rp-venue">Fall 2023&ndash;Fall 2025</span></div>
+    <h3 class="rp-title" id="labor">Applied Labor Economics</h3>
+    <p class="rp-oneliner">Fourth-year undergraduate elective introducing students to major topics and empirical methods in labor economics.</p>
+    <div class="rp-links">
+      <a class="rp-btn rp-btn-main" href="https://cesarlgm.github.io/documents/teaching/outline_labour_24_25.pdf" target="_blank">Syllabus</a>
+      <a class="rp-btn" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10112.htm" target="_blank">Course description</a>
+    </div>
   </div>
-  <div class="media stream-item view-compact">
-      <div class="media-body">
-          <div class="section-subheading article-title mb-0 mt-0"><a href="https://www.bu.edu/econ/" target="_blank" rel="noopener">Boston University</a></div>
-            <div class="article-style">
-              <strong><font color="#F45050">Teaching Assistant</font> </strong><br>
-              <u><i>Graduate level</i></u>
-              <ul>
-                <li><u>Economics of Labor Markets</u> (<a href="https://sites.google.com/view/paserman/home">Prof. Daniele Paserman</a>), Spring 2020, Fall 2021. <br> Master-level economics class studying the behavior of labor markets and its institutions in the United States</li>
-              </ul>
-              <u><i>Undergraduate level</i></u>
-              <ul>
-                <li><u>Poverty and Discrimination</u> (<a href="https://sites.bu.edu/kevinlang/">Prof. Kevin Lang</a>), Fall 2019. <br> 
-                This class examines the causes and consequences of poverty and discrimination in the United States. </li>
-                <li><u>Principles of Microeconomics</u> (Prof. Todd Idson), Fall 2018-Spring 2019 <br> Class introducing students to basic microeconomic topics.</li>
-              </ul>
-            </div>
-      </div>
-      <!--<div class="ml-3">
-          <img src="/research/images/idn_image_resized.png" height="84" width="150" alt="The Geography of Women's Opportunity: Evidence from Indonesia" loading="lazy">
-      </div>-->
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_development.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Instructor</span><span class="rp-badge">3rd-year undergraduate elective</span><span class="rp-venue">Spring 2024&ndash;Spring 2026</span></div>
+    <h3 class="rp-title" id="development">Development Economics</h3>
+    <p class="rp-oneliner">Third-year undergraduate elective introducing students to major topics in development economics.</p>
+    <div class="rp-links">
+      <a class="rp-btn rp-btn-main" href="https://cesarlgm.github.io/documents/teaching/ECNM10061_Development_Economics 2024-2025.pdf" target="_blank">Syllabus</a>
+      <a class="rp-btn" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10061.htm" target="_blank">Course description</a>
+    </div>
   </div>
-  <div class="media stream-item view-compact">
-      <div class="media-body">
-          <div class="section-subheading article-title mb-0 mt-0"><a href="https://economia.ucr.ac.cr/" target="_blank" rel="noopener">University of Costa Rica</a></div>
-            <div class="article-style">
-             <strong><font  color="#F45050">Instructor</font> </strong><br>
-              <ul>
-                <li> <u>Principles of Economics</u>, Spring 2014-Spring 2015<br>Undergraduate class that introduced non-economics majors to basic economic concepts.</li>
-              </ul>
-            </div>
-      </div>
-      <!--<div class="ml-3">
-          <img src="/research/images/idn_image_resized.png" height="84" width="150" alt="The Geography of Women's Opportunity: Evidence from Indonesia" loading="lazy">
-      </div>-->
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_econometrics.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Tutor</span><span class="rp-badge">3rd-year compulsory course</span><span class="rp-venue">Fall 2023&ndash;Fall 2025</span></div>
+    <h3 class="rp-title" id="econometrics">Essentials of Econometrics</h3>
+    <p class="rp-oneliner">Tutored for this third-year compulsory undergraduate class in econometrics.</p>
+    <div class="rp-links">
+      <a class="rp-btn" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10052.htm" target="_blank">Course description</a>
+    </div>
   </div>
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_dissertation.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Supervisor</span><span class="rp-badge">4th-year undergraduate, year-long</span><span class="rp-venue">2023&ndash;2026</span></div>
+    <h3 class="rp-title" id="dissertation">Honours Dissertation Supervision</h3>
+    <p class="rp-oneliner">Supervised year-long dissertation projects for 32 fourth-year undergraduate students.</p>
+  </div>
+</article>
 </div>
-<!--
-<div class="clicker" tabindex="1">Click me</div>
-<div class="hiddendiv">This is my abstract.</div>
-<style>
-.clicker {
-  cursor:pointer;
-}
-.hiddendiv {
-  display:none;
-}
-.clicker:focus + .hiddendiv {
-  display:block;
-}
-</style>
--->
+
+<h2 class="rp-section" id="boston"><a href="https://www.bu.edu/econ/" target="_blank" rel="noopener">Boston University</a></h2>
+
+<div class="rp-wip-grid">
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_labor-markets.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Teaching Assistant</span><span class="rp-badge">Master's</span><span class="rp-venue">Spring 2020, Fall 2021</span></div>
+    <h3 class="rp-title" id="labor-markets">Economics of Labor Markets</h3>
+    <p class="rp-oneliner">Master's-level class studying the behavior of labor markets and their institutions in the United States.</p>
+    <p class="rp-authors">With <a href="https://sites.google.com/view/paserman/home">Prof. Daniele Paserman</a></p>
+  </div>
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_poverty.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Teaching Assistant</span><span class="rp-badge">Undergraduate</span><span class="rp-venue">Fall 2019</span></div>
+    <h3 class="rp-title" id="poverty">Poverty and Discrimination</h3>
+    <p class="rp-oneliner">This class examines the causes and consequences of poverty and discrimination in the United States.</p>
+    <p class="rp-authors">With <a href="https://sites.bu.edu/kevinlang/">Prof. Kevin Lang</a></p>
+  </div>
+</article>
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_micro.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Teaching Assistant</span><span class="rp-badge">Undergraduate</span><span class="rp-venue">Fall 2018&ndash;Spring 2019</span></div>
+    <h3 class="rp-title" id="micro">Principles of Microeconomics</h3>
+    <p class="rp-oneliner">Class introducing students to basic microeconomic topics.</p>
+    <p class="rp-authors">With Prof. Todd Idson</p>
+  </div>
+</article>
+</div>
+
+<h2 class="rp-section" id="costa-rica"><a href="https://economia.ucr.ac.cr/" target="_blank" rel="noopener">University of Costa Rica</a></h2>
+
+<div class="rp-wip-grid">
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_principles.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Instructor</span><span class="rp-badge">Undergraduate, non-majors</span><span class="rp-venue">Spring 2014&ndash;Spring 2015</span></div>
+    <h3 class="rp-title" id="principles">Principles of Economics</h3>
+    <p class="rp-oneliner">Undergraduate class that introduced non-economics majors to basic economic concepts.</p>
+  </div>
+</article>
+</div>
+
+</div>
 
 <!--
 ## Office Hours Schedule, Spring 2026 ##{#office-hours}
@@ -132,4 +158,3 @@ summary: Taught at University of Edinburgh, Boston University and University of 
 </div>
 </div>
 -->
-

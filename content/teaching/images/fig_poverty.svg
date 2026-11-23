@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A balance scale tipped to one side">
+<title>A balance scale tipped to one side</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+<rect x="194" y="78" width="12" height="160" rx="5" fill="#ffffff"/><rect x="150" y="234" width="100" height="14" rx="7" fill="#ffffff"/><circle cx="200" cy="74" r="12" fill="#ffffff"/>
+<line x1="96" y1="112" x2="304" y2="84" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<g stroke="#ffffff" stroke-width="3"><line x1="98" y1="112" x2="70" y2="180"/><line x1="98" y1="112" x2="126" y2="180"/><line x1="302" y1="84" x2="274" y2="148"/><line x1="302" y1="84" x2="330" y2="148"/></g>
+<path d="M62,180 H134 Q128,204 98,204 Q68,204 62,180 Z" fill="#ffffff"/><path d="M266,148 H338 Q332,172 302,172 Q272,172 266,148 Z" fill="#f6b49d"/>
+<g fill="#f6b49d"><circle cx="87" cy="170" r="10"/><circle cx="109" cy="170" r="10"/><circle cx="98" cy="152" r="10"/></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A worker with a briefcase next to rising wage bars">
+<title>A worker with a briefcase next to rising wage bars</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><g fill="#ffffff"><circle cx="112" cy="150" r="16"/><path d="M92,172 H132 Q138,172 139,178 L144,220 H80 L85,178 Q86,172 92,172 Z"/><rect x="98" y="218" width="11" height="34" rx="5"/><rect x="115" y="218" width="11" height="34" rx="5"/></g>
+<rect x="140" y="200" width="34" height="26" rx="4" fill="#f6b49d"/><path d="M150,200 V193 H164 V200" fill="none" stroke="#f6b49d" stroke-width="4"/>
+<g fill="#ffffff"><rect x="204" y="202" width="22" height="50" rx="3"/><rect x="236" y="176" width="22" height="76" rx="3"/><rect x="268" y="146" width="22" height="106" rx="3"/><rect x="300" y="112" width="22" height="140" rx="3"/></g>
+<polyline points="200,170 245,140 278,112 312,84" fill="none" stroke="#f6b49d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polygon points="326,72 302,80 318,96" fill="#f6b49d"/>
+</svg>

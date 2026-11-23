@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A scatter plot with a fitted regression line">
+<title>A scatter plot with a fitted regression line</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+<polyline points="92,60 92,244 330,244" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#ffffff"><circle cx="118" cy="214" r="7"/><circle cx="132" cy="196" r="7"/><circle cx="146" cy="218" r="7"/><circle cx="160" cy="186" r="7"/><circle cx="174" cy="198" r="7"/><circle cx="190" cy="170" r="7"/><circle cx="204" cy="184" r="7"/><circle cx="216" cy="152" r="7"/><circle cx="232" cy="166" r="7"/><circle cx="246" cy="138" r="7"/><circle cx="260" cy="150" r="7"/><circle cx="274" cy="122" r="7"/><circle cx="288" cy="136" r="7"/><circle cx="302" cy="104" r="7"/><circle cx="312" cy="118" r="7"/><circle cx="150" cy="204" r="7"/><circle cx="238" cy="146" r="7"/></g>
+<line x1="108" y1="222" x2="318" y2="98" stroke="#f6b49d" stroke-width="7" stroke-linecap="round"/>
+</svg>

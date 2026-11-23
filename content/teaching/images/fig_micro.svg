@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Supply and demand curves crossing at an equilibrium">
+<title>Supply and demand curves crossing at an equilibrium</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+<polyline points="92,60 92,244 330,244" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="118" y1="82" x2="308" y2="226" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/><line x1="118" y1="226" x2="308" y2="82" stroke="#f6b49d" stroke-width="7" stroke-linecap="round"/>
+<g stroke="#ffffff" stroke-width="3" stroke-dasharray="6 8"><line x1="92" y1="154" x2="213" y2="154"/><line x1="213" y1="154" x2="213" y2="244"/></g><circle cx="213" cy="154" r="11" fill="#ffffff"/>
+</svg>

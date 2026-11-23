@@ -3,90 +3,116 @@ title:
 summary: Docente en la Universidad de Edimburgo, la Universidad de Boston y la Universidad de Costa Rica
 ---
 
-## Experiencia docente ##
-<hr>
+<div class="universal-wrapper not-prose rp tp">
 
+<header class="rp-intro">
+  <h1 class="rp-intro-title">Docencia</h1>
+  <p class="rp-intro-lede">He impartido cursos de economía laboral, economía del desarrollo y econometría en la Universidad de Edimburgo, la Universidad de Boston y la Universidad de Costa Rica.</p>
+  <nav class="rp-jump" aria-label="Secciones">
+    <a href="#edinburgh_es">Universidad de Edimburgo</a>
+    <a href="#boston_es">Universidad de Boston</a>
+    <a href="#costa-rica_es">Universidad de Costa Rica</a>
+  </nav>
+</header>
 
-<div class="universal-wrapper">
-  <div class="media stream-item view-compact">
-      <div class="media-body">
-          <div class="section-subheading article-title mb-0 mt-0"><a href="https://www.ed.ac.uk/economics" target="_blank" rel="noopener">Universidad de Edimburgo</a></div>
-            <div class="article-style">
-              <strong><font  color="#F45050">Instructor</font> </strong><br>
-              <ul>
-                <li>
-                  <u>Economía laboral aplicada (EN)</u>,  Otoño 2023&ndash;Otoño 2025  <br> Curso optativo del cuarto año de grado que introduce a los estudiantes a los principales temas y métodos empíricos en economía laboral. <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://cesarlgm.github.io/documents/teaching/outline_labour_24_25.pdf" target="_blank">Programa (EN)</a> <a class="btn btn-outline-primary btn-page-header btn-sm" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10112.htm" target="_blank">Descripción de la clase (EN)</a>
-                </li>
-                <li>
-                  <u>Economía del desarrollo (EN)</u>,  Primavera  2024&ndash;Primavera 2026  <br> Curso optativo del tercer año de grado que introduce a los estudiantes a los principales temas de la economía del desarrollo. <br> <a class="btn btn-outline-primary btn-page-header btn-sm" href="https://cesarlgm.github.io/documents/teaching/ECNM10061_Development_Economics 2024-2025.pdf" target="_blank">Programa (EN)</a>  <a class="btn btn-outline-primary btn-page-header btn-sm" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10061.htm" target="_blank">Descripción de la clase (EN)</a> 
-                </li>
-                <li>
-                  <u>Trabajos de final de grado</u>,  2023&ndash;2026. <br> Trabajo de tesis supervisado para estudiantes de grado de cuarto año (curso de un año de duración).
-                </li>
-              </ul>
-            <strong><font  color="#F45050">Tutor</font> </strong><br>
-                <ul>
-                  <li>
-                    <u>Fundamentos de econometría (EN)</u>,  Otoño 2023&ndash;Otoño 2025  <br> Tutor de clase obligatoria del grado en economía. <a class="btn btn-outline-primary btn-page-header btn-sm" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10052.htm" target="_blank">Descripción de la clase (EN)</a>
-                  </li>
-                </ul>
-            </div>
-      </div>
-      <!--<div class="ml-3">
-          <img src="/research/images/idn_image_resized.png" height="84" width="150" alt="The Geography of Women's Opportunity: Evidence from Indonesia" loading="lazy">
-      </div>-->
+<h2 class="rp-section" id="edinburgh_es"><a href="https://www.ed.ac.uk/economics" target="_blank" rel="noopener">Universidad de Edimburgo</a></h2>
+
+<div class="rp-wip-grid">
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_labor.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Instructor</span><span class="rp-badge">Optativa de cuarto año de grado</span><span class="rp-venue">Otoño 2023&ndash;Otoño 2025</span></div>
+    <h3 class="rp-title" id="labor_es">Economía laboral aplicada (EN)</h3>
+    <p class="rp-oneliner">Curso optativo del cuarto año de grado que introduce a los estudiantes a los principales temas y métodos empíricos en economía laboral.</p>
+    <div class="rp-links">
+      <a class="rp-btn rp-btn-main" href="https://cesarlgm.github.io/documents/teaching/outline_labour_24_25.pdf" target="_blank">Programa (EN)</a>
+      <a class="rp-btn" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10112.htm" target="_blank">Descripción del curso (EN)</a>
+    </div>
   </div>
-  <div class="media stream-item view-compact">
-      <div class="media-body">
-          <div class="section-subheading article-title mb-0 mt-0"><a href="https://www.bu.edu/econ/" target="_blank" rel="noopener">Universidad de Boston</a></div>
-            <div class="article-style">
-              <strong><font   color="#F45050">Asistente de docencia</font> </strong><br>
-              <u><i>Posgrado</i></u>
-              <ul>
-                <li><u>Economía laboral</u> (<a href="https://sites.google.com/view/paserman/home">Prof. Daniele Paserman</a>), Primavera 2020, Otoño 2021. <br> Clase de máster que estudia los mercados laborales y sus instituciones en los Estados Unidos.</li>
-              </ul>
-              <u><i>Grado</i></u>
-              <ul>
-                <li><u>Pobreza y discriminación</u> (<a href="https://sites.bu.edu/kevinlang/">Prof. Kevin Lang</a>), Otoño 2019. <br> 
-                Esta clase examina las causas y consecuencias de la pobreza y la discriminación en los Estados Unidos. </li>
-                <li><u>Principios de microeconomía</u> (Prof. Todd Idson), Otoño 2018-Primavera 2019 <br> Clase que introduce conceptos microeconómicos básicos.</li>
-              </ul>
-            </div>
-      </div>
-      <!--<div class="ml-3">
-          <img src="/research/images/idn_image_resized.png" height="84" width="150" alt="The Geography of Women's Opportunity: Evidence from Indonesia" loading="lazy">
-      </div>-->
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_development.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Instructor</span><span class="rp-badge">Optativa de tercer año de grado</span><span class="rp-venue">Primavera 2024&ndash;Primavera 2026</span></div>
+    <h3 class="rp-title" id="development_es">Economía del desarrollo (EN)</h3>
+    <p class="rp-oneliner">Curso optativo del tercer año de grado que introduce a los estudiantes a los principales temas de la economía del desarrollo.</p>
+    <div class="rp-links">
+      <a class="rp-btn rp-btn-main" href="https://cesarlgm.github.io/documents/teaching/ECNM10061_Development_Economics 2024-2025.pdf" target="_blank">Programa (EN)</a>
+      <a class="rp-btn" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10061.htm" target="_blank">Descripción del curso (EN)</a>
+    </div>
   </div>
-  <div class="media stream-item view-compact">
-      <div class="media-body">
-          <div class="section-subheading article-title mb-0 mt-0"><a href="https://economia.ucr.ac.cr/" target="_blank" rel="noopener">Universidad de Costa Rica</a></div>
-            <div class="article-style">
-             <strong><font  color="#F45050">Instructor</font> </strong><br>
-              <ul>
-                <li> <u>Principios de economía</u>, Primavera 2014-Primavera 2015<br>Clase de grado que introduce conceptos básicos de micro y macroeconomía.</li>
-              </ul>
-            </div>
-      </div>
-      <!--<div class="ml-3">
-          <img src="/research/images/idn_image_resized.png" height="84" width="150" alt="The Geography of Women's Opportunity: Evidence from Indonesia" loading="lazy">
-      </div>-->
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_econometrics.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Tutor</span><span class="rp-badge">Obligatoria de tercer año</span><span class="rp-venue">Otoño 2023&ndash;Otoño 2025</span></div>
+    <h3 class="rp-title" id="econometrics_es">Fundamentos de econometría (EN)</h3>
+    <p class="rp-oneliner">Tutor de esta clase obligatoria de econometría del tercer año de grado.</p>
+    <div class="rp-links">
+      <a class="rp-btn" href="http://www.drps.ed.ac.uk/25-26/dpt/cxecnm10052.htm" target="_blank">Descripción del curso (EN)</a>
+    </div>
   </div>
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_dissertation.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Supervisor</span><span class="rp-badge">Cuarto año de grado, anual</span><span class="rp-venue">2023&ndash;2026</span></div>
+    <h3 class="rp-title" id="dissertation_es">Trabajos de final de grado</h3>
+    <p class="rp-oneliner">Supervisión de trabajos de final de grado de un año de duración para 32 estudiantes de cuarto año.</p>
+  </div>
+</article>
 </div>
-<!--
-<div class="clicker" tabindex="1">Click me</div>
-<div class="hiddendiv">This is my abstract.</div>
-<style>
-.clicker {
-  cursor:pointer;
-}
-.hiddendiv {
-  display:none;
-}
-.clicker:focus + .hiddendiv {
-  display:block;
-}
-</style>
--->
+
+<h2 class="rp-section" id="boston_es"><a href="https://www.bu.edu/econ/" target="_blank" rel="noopener">Universidad de Boston</a></h2>
+
+<div class="rp-wip-grid">
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_labor-markets.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Asistente de docencia</span><span class="rp-badge">Máster</span><span class="rp-venue">Primavera 2020, Otoño 2021</span></div>
+    <h3 class="rp-title" id="labor-markets_es">Economía laboral</h3>
+    <p class="rp-oneliner">Clase de máster que estudia los mercados laborales y sus instituciones en los Estados Unidos.</p>
+    <p class="rp-authors">Con el <a href="https://sites.google.com/view/paserman/home">Prof. Daniele Paserman</a></p>
+  </div>
+</article>
+
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_poverty.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Asistente de docencia</span><span class="rp-badge">Grado</span><span class="rp-venue">Otoño 2019</span></div>
+    <h3 class="rp-title" id="poverty_es">Pobreza y discriminación</h3>
+    <p class="rp-oneliner">Esta clase examina las causas y consecuencias de la pobreza y la discriminación en los Estados Unidos.</p>
+    <p class="rp-authors">Con el <a href="https://sites.bu.edu/kevinlang/">Prof. Kevin Lang</a></p>
+  </div>
+</article>
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_micro.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge">Asistente de docencia</span><span class="rp-badge">Grado</span><span class="rp-venue">Otoño 2018&ndash;Primavera 2019</span></div>
+    <h3 class="rp-title" id="micro_es">Principios de microeconomía</h3>
+    <p class="rp-oneliner">Clase que introduce conceptos microeconómicos básicos.</p>
+    <p class="rp-authors">Con el Prof. Todd Idson</p>
+  </div>
+</article>
+</div>
+
+<h2 class="rp-section" id="costa-rica_es"><a href="https://economia.ucr.ac.cr/" target="_blank" rel="noopener">Universidad de Costa Rica</a></h2>
+
+<div class="rp-wip-grid">
+<article class="rp-paper rp-paper-compact">
+  <img class="rp-fig" src="/teaching/images/fig_principles.svg" alt="" loading="lazy">
+  <div class="rp-body">
+    <div class="rp-badges"><span class="rp-badge rp-badge-strong">Instructor</span><span class="rp-badge">Grado, no especialistas</span><span class="rp-venue">Primavera 2014&ndash;Primavera 2015</span></div>
+    <h3 class="rp-title" id="principles_es">Principios de economía</h3>
+    <p class="rp-oneliner">Clase de grado que introduce conceptos básicos de micro y macroeconomía.</p>
+  </div>
+</article>
+</div>
+
+</div>
 
 <!--
 ## Horario de oficina, primavera de 2026 ##{#office-hours}
