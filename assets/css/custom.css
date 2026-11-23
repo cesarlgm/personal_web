@@ -286,11 +286,21 @@ header nav a {
 @media (max-width: 900px) {
   .rp-wip-grid { grid-template-columns: 1fr; }
 }
+/* Research page on phones: badges, title and authors, then the figure at full screen width, then the rest.
+   .rp-body is flattened (display: contents) so its children can be reordered around the figure.
+   The teaching page (.tp) keeps its own floated layout. */
 @media (max-width: 640px) {
-  .rp-paper { grid-template-columns: 1fr; gap: 0.9rem; }
-  .rp-fig { width: 100%; max-width: 320px; }
-  .rp-paper-compact { grid-template-columns: 72px minmax(0, 1fr); }
-  .rp-paper-compact .rp-fig { width: 72px; }
+  .rp:not(.tp) { overflow-x: clip; }
+  .rp:not(.tp) .rp-paper { display: flex; flex-direction: column; gap: 0; }
+  .rp:not(.tp) .rp-body { display: contents; }
+  .rp:not(.tp) .rp-body > * { order: 5; }
+  .rp:not(.tp) .rp-badges { order: 1; }
+  .rp:not(.tp) .rp-title { order: 2; margin-bottom: 0.3rem; }
+  .rp:not(.tp) .rp-authors { order: 3; margin-bottom: 0.75rem; }
+  .rp:not(.tp) .rp-fig {
+    order: 4; width: 100vw; max-width: none; height: auto;
+    margin: 0 calc(50% - 50vw) 0.9rem; border-radius: 0;
+  }
   .rp-intro-title { font-size: 2rem; }
 }
 .dark .rp-badge:not(.rp-badge-strong):not(.rp-badge-new) { border-color: var(--color-neutral-500); color: var(--color-neutral-300); }
