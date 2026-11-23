@@ -36,13 +36,19 @@ Key files:
 
 ### Research and teaching pages
 
-Both are raw HTML embedded in Markdown, kept from the Wowchemy site. Each paper is a `<div class="media stream-item">` with:
-- An anchor `id` on the title div (deep links from the homepage News; Spanish anchors end in `_es`)
-- A `showHideText(id)` onclick button to toggle the abstract (`<p class="hidden" style="display: none">`); the script is at the top of the research page
-- A paper image from `content/research/images/` (the `_blue.png` variant is the one linked)
+Both are raw HTML embedded in Markdown, using the `.rp-*` card classes in `assets/css/custom.css`
+(wrapper `universal-wrapper not-prose rp`). Each paper or course is an `<article class="rp-paper">` with:
+- A 4:3 SVG figure (`rp-fig`): `content/research/images/fig_<id>.svg` or `content/teaching/images/fig_<id>.svg`,
+  all in one style (400x300, `#dd2c00` ground, `#e5491d` disc, white and `#f6b49d` shapes), drawn by
+  `figure_src/make_figures.mjs`. Three research figures (amenities, rooted, gender-conflict) are PNGs restyled
+  from the original illustrations by `figure_src/restyle_originals.py` (flat two-tone, same canvas and disc).
+- Badges (`rp-badge`, `rp-badge-strong`), an anchor `id` on the `rp-title` (deep links from the homepage News;
+  Spanish anchors end in `_es`), a `rp-summary`, and `rp-btn` links. On the research page `rp-summary` is a
+  `<ul>` with two bullets: what the paper does, then what it finds.
+- On the research page, a `showHideText(id)` button toggles the abstract; the script is at the top of that page
 
-The Bootstrap-era classes (`media`, `stream-item`, `btn btn-outline-primary`, ...) are styled in
-`assets/css/custom.css`, which also widens these pages. Do not add a global `.hidden` rule: it
+Compact cards (`rp-paper-compact`) sit in a two-column `rp-wip-grid`. The old Bootstrap-era classes
+(`media`, `stream-item`, ...) are still styled in `custom.css` but no longer used by these pages. Do not add a global `.hidden` rule: it
 overrides Tailwind's `lg:flex` and hides the navbar menu.
 
 ### Configuration layout
@@ -68,6 +74,8 @@ unchanged from the theme.
 - `layouts/_partials/functions/typography.html`: line 145 joins font weights with `;` instead of `,`.
   With `,` Google Fonts rejects the request (HTTP 400) and no web fonts load.
 - `layouts/_partials/functions/build_links.html`: see below.
+- `layouts/_partials/site_footer.html`: the theme footer without the "Made with Hugo Blox. Clone this
+  template →" credit line (the theme only hides it with a paid license). Re-check after `hugo mod get -u`.
 
 `layouts/_partials/functions/build_links.html` is a copy of the theme file without the line
 `{{ $seen.Set "set" (dict) }}`, which fails on Hugo 0.161+ ("assignment to entry in nil map").
