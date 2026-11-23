@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A balanced scale: salary on one pan, a graduate on the other">
+<title>A balanced scale: salary on one pan, a graduate on the other</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+
+<line x1="110" y1="252" x2="290" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<path d="M168,252 Q172,236 186,234 H214 Q228,236 232,252 Z" fill="#ffffff"/>
+<rect x="196" y="78" width="8" height="160" rx="4" fill="#ffffff"/>
+<line x1="104" y1="86" x2="296" y2="86" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="200" cy="80" r="11" fill="#ffffff"/>
+<g stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round">
+  <path d="M110,88 L82,168 M110,88 L138,168"/><path d="M290,88 L262,168 M290,88 L318,168"/>
+</g>
+<path d="M72,168 H148 Q146,192 110,194 Q74,192 72,168 Z" fill="#ffffff"/>
+<path d="M252,168 H328 Q326,192 290,194 Q254,192 252,168 Z" fill="#ffffff"/>
+<g fill="#f6b49d"><rect x="89" y="150" width="42" height="7" rx="3.5"/><rect x="89" y="159" width="42" height="7" rx="3.5"/><rect x="93" y="141" width="34" height="7" rx="3.5"/></g>
+<text x="110" y="134" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="40" fill="#ffffff">$</text>
+<g transform="translate(290 146) scale(0.9)" fill="#ffffff">
+  <polygon points="0,-14 30,-3 0,8 -30,-3"/>
+  <path d="M-17,1 V14 Q0,22 17,14 V1 L0,8 Z"/>
+  <line x1="26" y1="-3" x2="26" y2="16" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="26" cy="18" r="3.5"/>
+</g>
+
+</svg>

@@ -194,3 +194,121 @@ article.prose:has(.universal-wrapper) hr {
 header nav a {
   font-family: var(--hb-font-heading);
 }
+
+/* ===================================================================================
+   Research and teaching pages (2026 redesign). Scoped under .rp; the Wowchemy-style
+   entries above are no longer used by either page. Colors follow the theme variables (light and dark).
+   =================================================================================== */
+.rp { gap: 0; margin-top: 0.5rem; }
+.rp a { text-decoration: none; }
+
+.rp-intro { padding: 0.5rem 0 1.75rem; border-bottom: 1px solid var(--color-neutral-200); }
+.rp-intro-title {
+  font-family: var(--hb-font-heading); font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin: 0 0 0.6rem;
+}
+.rp-intro-lede { font-size: 1.2rem; line-height: 1.6; max-width: 46rem; color: var(--color-neutral-700); margin: 0; }
+.rp-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.1rem; }
+.rp-jump a {
+  font-size: 0.85rem; font-weight: 500; padding: 0.3rem 0.85rem; border-radius: 999px;
+  background: var(--color-neutral-100); color: var(--color-neutral-700);
+}
+.rp-jump a:hover { background: var(--color-primary-600); color: #fff; }
+
+/* Section headings */
+.rp-section {
+  font-family: var(--hb-font-heading); font-size: 1.6rem; font-weight: 700;
+  margin: 2.75rem 0 0.25rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--color-neutral-900);
+  scroll-margin-top: 5rem;
+}
+
+/* Paper entries */
+.rp-paper {
+  display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 1.6rem;
+  padding: 1.6rem 0; border-bottom: 1px solid var(--color-neutral-200);
+}
+.rp-fig { width: 180px; aspect-ratio: 4 / 3; border-radius: 0.5rem; display: block; }
+.rp-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-bottom: 0.45rem; }
+.rp-badge {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 0.15rem 0.55rem; border-radius: 999px; border: 1px solid var(--color-neutral-300); color: var(--color-neutral-600);
+}
+.rp-badge-strong { background: var(--color-secondary-700, #0B0C6B); border-color: transparent; color: #fff; }
+.rp-badge-new { border-color: var(--color-primary-600); color: var(--color-primary-600); }
+.rp-venue { font-size: 0.9rem; font-style: italic; color: var(--color-neutral-600); }
+.rp-title {
+  font-family: var(--hb-font-heading); font-size: 1.3rem; font-weight: 700; line-height: 1.3;
+  margin: 0 0 0.4rem; scroll-margin-top: 5rem;
+}
+.rp-oneliner { margin: 0 0 0.75rem; line-height: 1.6; }
+.rp-summary {
+  list-style: none; margin: 0 0 0.75rem; padding: 0.65rem 1rem 0.65rem 1rem; line-height: 1.55; font-size: 1rem;
+  border-left: 3px solid var(--color-primary-600); background: var(--color-primary-50, #fff4f0);
+  border-radius: 0 0.375rem 0.375rem 0;
+}
+.rp-summary li { position: relative; padding-left: 1.1rem; margin: 0; }
+.rp-summary li + li { margin-top: 0.35rem; }
+.rp-summary li::before {
+  content: ""; position: absolute; left: 0; top: 0.62em; width: 0.42rem; height: 0.42rem; border-radius: 50%;
+  background: var(--color-primary-600);
+}
+.rp-summary li + li { font-weight: 500; }
+.dark .rp-summary li::before { background: var(--color-primary-400); }
+.rp-authors { font-size: 0.92rem; color: var(--color-neutral-600); margin: 0 0 0.8rem; }
+.rp-authors a { color: inherit; border-bottom: 1px dotted currentColor; }
+.rp-links { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.rp-btn {
+  font-size: 0.82rem; font-weight: 500; padding: 0.28rem 0.75rem; border-radius: 0.375rem; cursor: pointer;
+  border: 1px solid var(--color-neutral-300); color: var(--color-neutral-700); transition: all 0.15s;
+}
+.rp-btn:hover { border-color: var(--color-primary-600); color: var(--color-primary-600); }
+.rp-btn-main { background: var(--color-primary-600); border-color: var(--color-primary-600); color: #fff; }
+.rp-btn-main:hover { background: var(--color-primary-700, #b32400); color: #fff; }
+.rp-abstract { margin: 0.9rem 0 0; font-size: 0.9rem; line-height: 1.6; text-align: justify; color: var(--color-neutral-700); }
+
+/* Work in progress: two compact cards side by side */
+.rp-wip-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+.rp-paper-compact { grid-template-columns: 96px minmax(0, 1fr); gap: 1rem; }
+.rp-paper-compact .rp-fig { width: 96px; }
+.rp-paper-compact .rp-title { font-size: 1.1rem; }
+
+/* Dark mode */
+.dark .rp-intro, .dark .rp-paper { border-color: var(--color-neutral-700); }
+.dark .rp-intro-lede, .dark .rp-abstract { color: var(--color-neutral-300); }
+.dark .rp-jump a { background: var(--color-neutral-800); color: var(--color-neutral-200); }
+.dark .rp-section { border-color: var(--color-neutral-200); }
+.dark .rp-summary { background: rgb(255 110 64 / 0.1); border-color: var(--color-primary-400); }
+.dark .rp-badge-strong { background: var(--color-secondary-400, #8c8ee8); color: #0b1020; }
+.dark .rp-badge-new { border-color: var(--color-primary-400); color: var(--color-primary-400); }
+.dark .rp-authors, .dark .rp-venue, .dark .rp-btn { color: var(--color-neutral-300); }
+.dark .rp-btn { border-color: var(--color-neutral-600); }
+.dark .rp-btn-main { background: var(--color-primary-400); border-color: var(--color-primary-400); color: #0b1020; }
+
+@media (max-width: 900px) {
+  .rp-wip-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .rp-paper { grid-template-columns: 1fr; gap: 0.9rem; }
+  .rp-fig { width: 100%; max-width: 320px; }
+  .rp-paper-compact { grid-template-columns: 72px minmax(0, 1fr); }
+  .rp-paper-compact .rp-fig { width: 72px; }
+  .rp-intro-title { font-size: 2rem; }
+}
+.dark .rp-badge:not(.rp-badge-strong):not(.rp-badge-new) { border-color: var(--color-neutral-500); color: var(--color-neutral-300); }
+
+/* Teaching page (.tp): two-column grid of bordered course cards; the figure floats left and the
+   text wraps around it. */
+.tp .rp-wip-grid { gap: 1.25rem; margin-top: 1.25rem; }
+.tp .rp-paper-compact {
+  display: flow-root; padding: 1.1rem; border: 1px solid var(--color-neutral-200);
+  border-radius: 0.75rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+}
+.tp .rp-paper-compact .rp-fig { float: left; width: 168px; margin: 0.15rem 1.1rem 0.6rem 0; }
+.tp .rp-paper-compact .rp-title { font-size: 1.15rem; }
+.tp .rp-oneliner { font-size: 0.88rem; line-height: 1.55; color: var(--color-neutral-600); margin-bottom: 0.6rem; }
+.tp .rp-authors { font-size: 0.85rem; margin-bottom: 0.6rem; }
+.tp .rp-links { clear: none; }
+.dark .tp .rp-paper-compact { border-color: var(--color-neutral-700); background: rgb(255 255 255 / 0.02); }
+.dark .tp .rp-oneliner { color: var(--color-neutral-300); }
+@media (max-width: 640px) {
+  .tp .rp-paper-compact .rp-fig { width: 120px; margin-right: 0.9rem; }
+}

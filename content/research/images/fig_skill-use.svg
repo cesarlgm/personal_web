@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A graduation cap linked to four skills: social, abstract, adaptive and manual">
+<title>A graduation cap linked to four skills: social, abstract, adaptive and manual</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+
+<g transform="translate(200 86) scale(1.4)" fill="#ffffff">
+  <polygon points="0,-14 30,-3 0,8 -30,-3"/>
+  <path d="M-17,1 V14 Q0,22 17,14 V1 L0,8 Z"/>
+  <line x1="26" y1="-3" x2="26" y2="16" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="26" cy="18" r="3.5"/>
+</g>
+<g stroke="#f6b49d" stroke-width="4" stroke-linecap="round" fill="none">
+  <path d="M200,112 V132 M110,132 H290 M110,132 V150 M170,132 V150 M230,132 V150 M290,132 V150"/>
+</g>
+<g transform="translate(110 186)"><rect x="-26" y="-26" width="52" height="52" rx="11" fill="#ffffff"/><g transform="scale(0.85)"><path d="M-16,-12 H16 Q20,-12 20,-8 V6 Q20,10 16,10 H-2 L-12,19 V10 H-16 Q-20,10 -20,6 V-8 Q-20,-12 -16,-12 Z" fill="#dd2c00"/></g></g>
+<g transform="translate(170 186)"><rect x="-26" y="-26" width="52" height="52" rx="11" fill="#ffffff"/><g transform="scale(0.85)"><g fill="#dd2c00"><circle cx="0" cy="-5" r="13"/><rect x="-7" y="7" width="14" height="6" rx="2"/><rect x="-5" y="15" width="10" height="4" rx="2"/></g></g></g>
+<g transform="translate(230 186)"><rect x="-26" y="-26" width="52" height="52" rx="11" fill="#ffffff"/><g transform="scale(0.85)"><g fill="none" stroke="#dd2c00" stroke-width="5" stroke-linecap="round"><path d="M-14,-4 A15,15 0 0 1 12,-10"/><path d="M14,4 A15,15 0 0 1 -12,10"/></g><g fill="#dd2c00"><path d="M8,-17 L17,-9 L6,-5 Z"/><path d="M-8,17 L-17,9 L-6,5 Z"/></g></g></g>
+<g transform="translate(290 186)"><rect x="-26" y="-26" width="52" height="52" rx="11" fill="#ffffff"/><g transform="scale(0.85)"><g fill="#dd2c00" transform="rotate(-40)"><rect x="-3.5" y="-6" width="7" height="28" rx="3.5"/><rect x="-14" y="-18" width="28" height="12" rx="3"/></g></g></g>
+<line x1="80" y1="236" x2="320" y2="236" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+
+</svg>

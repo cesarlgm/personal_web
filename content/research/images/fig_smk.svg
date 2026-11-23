@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A teacher points at a board showing a gear and a computer">
+<title>A teacher points at a board showing a gear and a computer</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<rect x="70" y="74" width="168" height="118" rx="10" fill="none" stroke="#ffffff" stroke-width="7"/>
+<line x1="132" y1="192" x2="116" y2="252" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<line x1="176" y1="192" x2="192" y2="252" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(130 133)" fill="#ffffff">
+  <circle r="22"/>
+  <rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(0)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(45)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(90)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(135)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(180)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(225)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(270)"/><rect x="-6" y="-31" width="12" height="14" rx="3" transform="rotate(315)"/>
+  <circle r="9" fill="#e5491d"/>
+</g>
+<g fill="#f6b49d">
+  <rect x="168" y="112" width="44" height="30" rx="4"/><rect x="186" y="142" width="8" height="8"/><rect x="176" y="150" width="28" height="5" rx="2.5"/>
+</g>
+<rect x="173" y="117" width="34" height="20" rx="2" fill="#e5491d"/>
+<g transform="translate(300 252) scale(1.1)" fill="#ffffff">
+  <path d="M-14,-86 Q-15,-102 0,-102 Q15,-102 14,-86 L15,-76 Q10,-73 8,-78 L-8,-78 Q-10,-73 -15,-76 Z"/><circle cx="0" cy="-86" r="12"/><path d="M-13,-69 H13 Q17,-69 18,-65 L25,-30 Q26,-27 22,-27 H-22 Q-26,-27 -25,-30 L-18,-65 Q-17,-69 -13,-69 Z"/><rect x="-11" y="-25" width="9" height="25" rx="4.5"/><rect x="2" y="-25" width="9" height="25" rx="4.5"/><rect x="-29" y="-67" width="8" height="32" rx="4" transform="rotate(140 -25 -67)"/><line x1="-45" y1="-91" x2="-72" y2="-123" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/><rect x="21" y="-67" width="8" height="30" rx="4" transform="rotate(-8 25 -67)"/><polygon points="0,-112 26,-103 0,-94 -26,-103"/><rect x="-12" y="-101" width="24" height="9" rx="2"/><line x1="22" y1="-103" x2="22" y2="-90" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+
+</svg>
