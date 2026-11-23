@@ -59,6 +59,9 @@ markup:
     lineNos: false
 security:
   _merge: deep
+  # Hugo 0.163+ no longer allows the Tailwind CLI by default; list it explicitly (defaults kept).
+  exec:
+    allow: ['^(dart-)?sass(-embedded)?$', '^go$', '^git$', '^node$', '^npx$', '^postcss$', '^tailwindcss$']
 sitemap:
   _merge: deep
 permalinks:

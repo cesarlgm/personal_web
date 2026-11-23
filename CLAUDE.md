@@ -8,8 +8,9 @@ A Hugo-based personal academic website for César Garro-Marín ([cesargarromarin
 
 ## Commands
 
-Needs Hugo Extended **0.162.0** (pinned in `netlify.toml` and `hugoblox.yaml`; newer Hugo releases
-block the Tailwind CLI under their default security policy), Go, Node 22+ and pnpm.
+Needs Hugo Extended **0.162.0** (pinned in `netlify.toml` and `hugoblox.yaml`), Go, Node 22+ and pnpm.
+Newer Hugo releases block the Tailwind CLI under their default security policy; `security.exec.allow`
+in `config/_default/hugo.yaml` lists `tailwindcss` so they build too.
 
 ```bash
 pnpm install                 # Tailwind CLI and Pagefind (first time, or after package.json changes)
