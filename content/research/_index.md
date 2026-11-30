@@ -92,7 +92,7 @@ function showHideText(id) {
 <article class="rp-paper">
   <img class="rp-fig" src="/research/images/fig_smk.svg" alt="" loading="lazy">
   <div class="rp-body">
-    <div class="rp-badges"><span class="rp-badge">Submitted</span><span class="rp-badge rp-badge-new">Revised draft</span></div>
+    <div class="rp-badges"><span class="rp-badge">Submitted</span><span class="rp-badge rp-badge-new">New version (Nov 26)</span></div>
     <h3 class="rp-title" id="smk">Linking Vocational Schools to Industry: Effects on Teachers in Indonesia</h3>
     <ul class="rp-summary">
       <li>We evaluate a large training program for vocational high school teachers in Indonesia.</li>
