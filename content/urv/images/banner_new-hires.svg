@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="A suitcase and a passport" preserveAspectRatio="xMidYMid slice">
+<title>A suitcase and a passport</title>
+<rect width="1000" height="260" fill="#dd2c00"/>
+<circle cx="151.03509895998286" cy="95.21065511886263" r="152.79434471885907" fill="#e5491d"/><circle cx="446.7055719316704" cy="201.43165591085562" r="122.79748225089861" fill="#e5491d"/><path d="M456.9830946828006,260 a89.17184723012497,89.17184723012497 0 0 1 178.34369446024994,0 Z" fill="#0B0C6B"/><circle cx="323.98850203171605" cy="107.3254783648008" r="41.82586820353754" fill="none" stroke="#f6b49d" stroke-width="5"/><circle cx="139.08045438874979" cy="218.98191087020678" r="24.42760705868568" fill="none" stroke="#ffffff" stroke-width="4"/><circle cx="530.4851330252859" cy="51.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="530.4851330252859" cy="69.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="530.4851330252859" cy="87.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="530.4851330252859" cy="105.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="548.4851330252859" cy="51.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="548.4851330252859" cy="69.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="548.4851330252859" cy="87.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="548.4851330252859" cy="105.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="566.4851330252859" cy="51.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="566.4851330252859" cy="69.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="566.4851330252859" cy="87.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="566.4851330252859" cy="105.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="584.4851330252859" cy="51.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="584.4851330252859" cy="69.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="584.4851330252859" cy="87.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="584.4851330252859" cy="105.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="602.4851330252859" cy="51.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="602.4851330252859" cy="69.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="602.4851330252859" cy="87.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><circle cx="602.4851330252859" cy="105.92222565304837" r="3.2" fill="#ffffff" opacity="0.75"/><path d="M60.165116305142874,137.38211929296085 q60,-50 120,0 t120,0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9"/><rect x="393.4235083888052" y="135.33424832676246" width="80.38955349093158" height="18" rx="9" fill="#f6b49d"/>
+<g transform="translate(640 -20) scale(0.95)">
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<path d="M168,112 V92 Q168,82 178,82 H222 Q232,82 232,92 V112" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+<rect x="112" y="110" width="176" height="130" rx="16" fill="#ffffff"/>
+<g fill="#f6b49d"><rect x="146" y="110" width="12" height="130"/><rect x="242" y="110" width="12" height="130"/></g>
+<g fill="#ffffff"><circle cx="136" cy="246" r="8"/><circle cx="264" cy="246" r="8"/></g>
+<g transform="rotate(-8 300 200)">
+  <rect x="262" y="148" width="72" height="98" rx="8" fill="#f6b49d"/>
+  <circle cx="298" cy="188" r="17" fill="none" stroke="#dd2c00" stroke-width="4"/>
+  <path d="M281,188 H315 M298,171 Q288,188 298,205 M298,171 Q308,188 298,205" fill="none" stroke="#dd2c00" stroke-width="3"/>
+  <rect x="280" y="218" width="36" height="5" rx="2.5" fill="#dd2c00"/>
+</g>
+</g>
+</svg>

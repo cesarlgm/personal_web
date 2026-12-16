@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A suitcase and a passport">
+<title>A suitcase and a passport</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<path d="M168,112 V92 Q168,82 178,82 H222 Q232,82 232,92 V112" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+<rect x="112" y="110" width="176" height="130" rx="16" fill="#ffffff"/>
+<g fill="#f6b49d"><rect x="146" y="110" width="12" height="130"/><rect x="242" y="110" width="12" height="130"/></g>
+<g fill="#ffffff"><circle cx="136" cy="246" r="8"/><circle cx="264" cy="246" r="8"/></g>
+<g transform="rotate(-8 300 200)">
+  <rect x="262" y="148" width="72" height="98" rx="8" fill="#f6b49d"/>
+  <circle cx="298" cy="188" r="17" fill="none" stroke="#dd2c00" stroke-width="4"/>
+  <path d="M281,188 H315 M298,171 Q288,188 298,205 M298,171 Q308,188 298,205" fill="none" stroke="#dd2c00" stroke-width="3"/>
+  <rect x="280" y="218" width="36" height="5" rx="2.5" fill="#dd2c00"/>
+</g>
+</svg>

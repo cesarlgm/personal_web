@@ -34,6 +34,7 @@ Key files:
 - `content/contact.md`: `contact-info` block
 - `data/authors/cesar.yaml`: profile (name, role, affiliation, links, interests; an `education:` list would show on the homepage). Spanish overrides in `data/es/authors/cesar.yaml` (only the translated fields). Photo: `assets/media/authors/cesar.jpg`.
 - `content/blogs/`: published non-technical summaries, linked from the research page (`authors: [cesar]`).
+- `content/urv/`: unlisted how-to guides for URV economics faculty (`/urv/`, `/es/urv/`). Not in the menu; `build.list: never` and `sitemap.disable` (cascaded) keep them out of lists and the sitemap, `data-pagefind-ignore` out of search. Raw HTML with `.rp-*` plus `.hw-*` classes in `custom.css` (wide column, smaller type than research/teaching). Landing `_index.md` is a launcher of teaching-style cards (`rp tp` wrapper, `rp-paper-compact` with figures from `figure_src/make_urv_figures.mjs` in `content/urv/images/`; the same script draws the `banner_<id>.svg` header of each section page) to `new-hires/`, `certification/`, `procedures/`, `funding/`, `contacts/`; short guides live inside their section page (the expenses guide is on `funding/`). `expenses/_index.es.md` is the old Spanish guide, to fold into `funding/_index.es.md` in the Spanish pass. New guide: add `content/urv/<slug>/_index.md` (+ `_index.es.md`; a section, so it gets the wide layout of teaching rather than the docs layout with a sidebar) and a `hw-card` on both landing pages.
 
 ### Research and teaching pages
 

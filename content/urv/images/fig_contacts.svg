@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="A contact card and an envelope">
+<title>A contact card and an envelope</title>
+<rect width="400" height="300" fill="#dd2c00"/>
+<circle cx="200" cy="148" r="122" fill="#e5491d"/>
+
+<line x1="64" y1="252" x2="336" y2="252" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<rect x="88" y="92" width="150" height="112" rx="12" fill="#ffffff"/>
+<circle cx="128" cy="134" r="16" fill="#f6b49d"/>
+<path d="M104,182 Q104,160 128,160 Q152,160 152,182 Z" fill="#f6b49d"/>
+<g fill="#f6b49d"><rect x="166" y="124" width="54" height="8" rx="4"/><rect x="166" y="142" width="44" height="6" rx="3"/><rect x="166" y="156" width="50" height="6" rx="3"/></g>
+<g transform="rotate(6 280 190)">
+  <rect x="222" y="150" width="112" height="80" rx="8" fill="#f6b49d"/>
+  <path d="M226,156 L278,196 L330,156" fill="none" stroke="#dd2c00" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

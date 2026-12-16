@@ -451,3 +451,76 @@ header nav a {
   .df-phase:last-child { border-radius: 0 0 6px 6px !important; }
   .df-deck { font-size: 1.2rem; }
 }
+
+/* ===================================================================================
+   URV how-to guides (content/urv/, unlisted): reuse .rp-* plus these.
+   Wide column, smaller type than research/teaching, and the site palette used actively:
+   navy (--color-secondary-500, #0B0C6B) for headings and structure, red-orange
+   (--color-primary-600, #dd2c00) for accents, links and step numbers. The theme swaps both to lighter shades in dark mode.
+   =================================================================================== */
+.hw { font-size: 0.95rem; --hw-navy: var(--color-secondary-500, #0B0C6B); --hw-red: var(--color-primary-600, #dd2c00); }
+
+/* Intro: navy title with a short red-orange rule underneath */
+.hw .rp-intro { border-bottom: 2px solid var(--hw-navy); }
+.hw .rp-intro-title { font-size: 1.9rem; color: var(--hw-navy); }
+.hw .rp-intro-title::after {
+  content: ""; display: block; width: 3.5rem; height: 4px; margin-top: 0.55rem; border-radius: 2px; background: var(--hw-red);
+}
+.hw .rp-intro-lede { font-size: 1.02rem; max-width: none; }
+
+/* Section headings: navy text, red-orange underline */
+.hw .rp-section { font-size: 1.3rem; margin-top: 2rem; color: var(--hw-navy); border-bottom: 2px solid var(--hw-red); }
+.dark .hw .rp-section { border-color: var(--hw-red); }
+.hw:not(.tp) .rp-title { font-size: 1.1rem; }
+.hw.tp .rp-title a { color: var(--hw-navy); }
+.hw.tp .rp-title a:hover { color: var(--hw-red); }
+.hw .rp-oneliner { font-size: 0.95rem; }
+.hw strong { color: var(--hw-navy); }
+
+/* Guide cards on the landing page: navy accent bar, tinted background */
+.hw-card {
+  margin-top: 1rem; padding: 1rem 1.25rem; border-left: 4px solid var(--hw-navy); border-radius: 0 0.5rem 0.5rem 0;
+  background: var(--color-secondary-50, #f0f0fb);
+}
+.hw-card .rp-title a { color: var(--hw-navy); }
+.hw-card .rp-title a:hover { color: var(--hw-red); }
+.dark .hw-card { background: rgb(140 142 232 / 0.1); }
+
+.hw-back { margin: 0 0 0.5rem; font-size: 0.85rem; }
+.hw-back a, .hw-text a, .hw-facts a, .hw-steps a { color: var(--hw-red); font-weight: 500; }
+.hw-back a:hover, .hw-facts a:hover, .hw-steps a:hover { text-decoration: underline; }
+.hw-facts { margin-top: 1rem; font-size: 0.95rem; }
+.hw-facts li + li { font-weight: 400; }
+.hw-text { margin: 0.9rem 0 0.7rem; line-height: 1.6; }
+
+/* Subsections inside a section (e.g. New Hires): navy, smaller than .rp-section */
+.hw-sub { font-family: var(--hb-font-heading); font-size: 1.08rem; font-weight: 700; color: var(--hw-navy); margin: 1.4rem 0 0.4rem; }
+
+/* Section banners (figure_src/make_urv_figures.mjs): full width, cropped to a fixed height on phones */
+.hw-banner { display: block; width: 100%; height: clamp(110px, 22vw, 220px); object-fit: cover; object-position: right center; border-radius: 0.6rem; margin: 0 0 0.5rem; }
+
+/* Billing box: navy frame, navy text */
+.hw-box {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; max-width: 34rem;
+  padding: 0.8rem 1rem; border: 1px solid var(--hw-navy); border-left-width: 4px; border-radius: 0.5rem;
+  background: var(--color-secondary-50, #f0f0fb);
+}
+.hw-box pre {
+  margin: 0; font-family: inherit; font-size: 0.95rem; font-weight: 700; line-height: 1.6; white-space: pre-wrap;
+  background: none; padding: 0; color: var(--hw-navy);
+}
+.dark .hw-box { background: rgb(140 142 232 / 0.1); }
+
+/* Numbered steps: red-orange number discs */
+.hw-steps { list-style: none; counter-reset: hw-step; margin: 1rem 0 0; padding: 0; line-height: 1.6; }
+.hw-steps li { counter-increment: hw-step; position: relative; padding-left: 2.3rem; min-height: 1.6rem; }
+.hw-steps li + li { margin-top: 0.6rem; }
+.hw-steps li::before {
+  content: counter(hw-step); position: absolute; left: 0; top: 0;
+  width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--hw-red); color: #fff; font-size: 0.8rem; font-weight: 700;
+}
+.dark .hw-steps li::before { color: #0b1020; }
+
+.hw-note { margin: 1.75rem 0 0; font-size: 0.82rem; font-style: italic; color: var(--color-neutral-600); }
+.dark .hw-note { color: var(--color-neutral-400); }
