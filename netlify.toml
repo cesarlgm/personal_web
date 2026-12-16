@@ -1,6 +1,6 @@
 # Hugo Blox (Tailwind) build. Hugo version must match hugoblox.yaml.
 [build]
-  command = "pnpm install --no-frozen-lockfile && hugo --gc --minify -b $URL && pnpm run pagefind && pnpm run protect"
+  command = "pnpm install --no-frozen-lockfile && node scripts/urv-bundle.mjs unpack && hugo --gc --minify -b $URL && pnpm run pagefind && pnpm run protect"
   publish = "public"
 
 [build.environment]
@@ -14,10 +14,10 @@
   HUGO_ENV = "production"
 
 [context.deploy-preview]
-  command = "pnpm install --no-frozen-lockfile && hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL && pnpm run pagefind && pnpm run protect"
+  command = "pnpm install --no-frozen-lockfile && node scripts/urv-bundle.mjs unpack && hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL && pnpm run pagefind && pnpm run protect"
 
 [context.branch-deploy]
-  command = "pnpm install --no-frozen-lockfile && hugo --gc --minify -b $DEPLOY_PRIME_URL && pnpm run pagefind && pnpm run protect"
+  command = "pnpm install --no-frozen-lockfile && node scripts/urv-bundle.mjs unpack && hugo --gc --minify -b $DEPLOY_PRIME_URL && pnpm run pagefind && pnpm run protect"
 
 [[plugins]]
   package = "netlify-plugin-hugo-cache-resources"

@@ -13,3 +13,7 @@ hugo_stats.json
 node_modules/
 pagefind/
 static/pagefind/
+
+# URV wiki: source stays local, the repo holds the encrypted urv.enc (scripts/urv-bundle.mjs)
+content/urv/
+.urv-key

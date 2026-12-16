@@ -1,0 +1,6 @@
+#!/bin/sh
+# Re-encrypt content/urv/ into urv.enc before every commit (scripts/urv-bundle.mjs).
+# content/urv/ is gitignored; urv.enc is what the public repo holds.
+cd "$(git rev-parse --show-toplevel)" || exit 1
+node scripts/urv-bundle.mjs pack || { echo "pre-commit: URV bundle failed; commit aborted." >&2; exit 1; }
+git add urv.enc
