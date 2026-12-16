@@ -29,6 +29,6 @@ summary: Degree equivalence, visa and residency, and first steps for new hires a
   <li>Request affiliation to <a href="https://www.eco-sos.urv.cat/es/" target="_blank" rel="noopener">ECO-SOS</a>.</li>
 </ol>
 
-<p class="hw-note">These notes are informal and may be out of date. When in doubt, check with the department administration.</p>
+<p class="hw-note">These notes are informal and may be out of date. When in doubt, please check with the department administration.</p>
 
 </div>
