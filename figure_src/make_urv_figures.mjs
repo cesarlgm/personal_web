@@ -94,6 +94,54 @@ ${ground()}
 <line x1="152" y1="182" x2="248" y2="182" stroke="${BG}" stroke-width="3" stroke-dasharray="6 5"/>
 <text x="246" y="212" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="26" fill="${BG}">&#8364;500</text>` };
 
+// New-hires subpages (added last so the earlier banners keep their seeds).
+// Degree equivalence: a graduation cap over two diplomas joined by an equals sign.
+const scroll = (x, y) => `<rect x="${x}" y="${y}" width="84" height="56" rx="8" fill="${W}"/><g fill="${TINT}"><rect x="${x + 14}" y="${y + 16}" width="56" height="6" rx="3"/><rect x="${x + 14}" y="${y + 30}" width="40" height="6" rx="3"/></g>`;
+pics["degree-equivalence"] = { title: "A graduation cap over two equal diplomas", body: `
+${ground()}
+<path d="M200,62 L292,98 L200,134 L108,98 Z" fill="${W}"/>
+<path d="M150,114 V146 Q200,168 250,146 V114 L200,134 Z" fill="${TINT}"/>
+<path d="M276,104 V146" stroke="${W}" stroke-width="5" stroke-linecap="round"/><circle cx="276" cy="150" r="7" fill="${W}"/>
+${scroll(86, 184)}${scroll(230, 184)}
+<g fill="${W}"><rect x="184" y="200" width="32" height="7" rx="3.5"/><rect x="184" y="216" width="32" height="7" rx="3.5"/></g>` };
+
+// Visa: an open passport with a round entry stamp.
+pics.visa = { title: "An open passport with an entry stamp", body: `
+${ground()}
+<rect x="96" y="84" width="208" height="150" rx="12" fill="${W}"/>
+<line x1="200" y1="92" x2="200" y2="226" stroke="${TINT}" stroke-width="4"/>
+<circle cx="146" cy="134" r="22" fill="${TINT}"/>
+<path d="M118,196 Q118,170 146,170 Q174,170 174,196 Z" fill="${TINT}"/>
+<g fill="${TINT}"><rect x="118" y="208" width="56" height="6" rx="3"/></g>
+<g transform="rotate(-12 252 158)">
+  <circle cx="252" cy="158" r="34" fill="none" stroke="${BG}" stroke-width="5"/>
+  <circle cx="252" cy="158" r="24" fill="none" stroke="${BG}" stroke-width="2.5"/>
+  <rect x="232" y="153" width="40" height="10" rx="3" fill="${BG}"/>
+</g>` };
+
+// Arrival: a house with a key in front.
+pics.arrival = { title: "A house and a key", body: `
+${ground()}
+<path d="M110,140 L200,72 L290,140" fill="none" stroke="${W}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="128" y="132" width="144" height="114" fill="${W}"/>
+<rect x="182" y="178" width="36" height="68" rx="4" fill="${TINT}"/>
+<rect x="144" y="152" width="28" height="28" rx="4" fill="${TINT}"/><rect x="228" y="152" width="28" height="28" rx="4" fill="${TINT}"/>
+<g transform="rotate(-20 300 206)">
+  <circle cx="278" cy="206" r="18" fill="${TINT}"/><circle cx="278" cy="206" r="7" fill="${BG}"/>
+  <rect x="294" y="202" width="48" height="9" rx="3" fill="${TINT}"/>
+  <rect x="326" y="210" width="7" height="12" fill="${TINT}"/><rect x="336" y="210" width="6" height="9" fill="${TINT}"/>
+</g>` };
+
+// Department: a university building with columns and a flag.
+pics.department = { title: "A university building with columns", body: `
+${ground()}
+<path d="M200,52 V82" stroke="${W}" stroke-width="5" stroke-linecap="round"/>
+<path d="M202,54 L232,62 L202,70 Z" fill="${TINT}"/>
+<path d="M104,124 L200,82 L296,124 Z" fill="${W}"/>
+<rect x="112" y="128" width="176" height="14" rx="3" fill="${TINT}"/>
+<g fill="${W}">${[128, 166, 204, 242].map((x) => `<rect x="${x}" y="148" width="22" height="80" rx="3"/>`).join("")}</g>
+<rect x="100" y="230" width="200" height="16" rx="4" fill="${W}"/>` };
+
 const card = ({ title, body }) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="${title}">
 <title>${title}</title>
 <rect width="400" height="300" fill="${BG}"/>
