@@ -202,9 +202,10 @@ header nav a {
 .rp { gap: 0; margin-top: 0.5rem; }
 .rp a { text-decoration: none; }
 
-.rp-intro { padding: 0.5rem 0 1.75rem; border-bottom: 1px solid var(--color-neutral-200); }
+.rp-intro { padding: 0.5rem 0 1.75rem; border-bottom: 2px solid var(--color-secondary-500, #0B0C6B); }
 .rp-intro-title {
   font-family: var(--hb-font-heading); font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin: 0 0 0.6rem;
+  color: var(--color-secondary-500, #0B0C6B);
 }
 .rp-intro-lede { font-size: 1.2rem; line-height: 1.6; max-width: 46rem; color: var(--color-neutral-700); margin: 0; }
 .rp-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.1rem; }
@@ -214,10 +215,11 @@ header nav a {
 }
 .rp-jump a:hover { background: var(--color-primary-600); color: #fff; }
 
-/* Section headings */
+/* Section headings: navy text, red-orange rule (as on the URV pages) */
 .rp-section {
   font-family: var(--hb-font-heading); font-size: 1.6rem; font-weight: 700;
-  margin: 2.75rem 0 0.25rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--color-neutral-900);
+  margin: 2.75rem 0 0.25rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--color-primary-600, #dd2c00);
+  color: var(--color-secondary-500, #0B0C6B);
   scroll-margin-top: 5rem;
 }
 
@@ -272,10 +274,10 @@ header nav a {
 .rp-paper-compact .rp-title { font-size: 1.1rem; }
 
 /* Dark mode */
-.dark .rp-intro, .dark .rp-paper { border-color: var(--color-neutral-700); }
+.dark .rp-paper { border-color: var(--color-neutral-700); }
 .dark .rp-intro-lede, .dark .rp-abstract { color: var(--color-neutral-300); }
 .dark .rp-jump a { background: var(--color-neutral-800); color: var(--color-neutral-200); }
-.dark .rp-section { border-color: var(--color-neutral-200); }
+.dark .rp-section { border-color: var(--color-primary-600, #dd2c00); }
 .dark .rp-summary { background: rgb(255 110 64 / 0.1); border-color: var(--color-primary-400); }
 .dark .rp-badge-strong { background: var(--color-secondary-400, #8c8ee8); color: #0b1020; }
 .dark .rp-badge-new { border-color: var(--color-primary-400); color: var(--color-primary-400); }
@@ -460,17 +462,13 @@ header nav a {
    =================================================================================== */
 .hw { font-size: 0.95rem; --hw-navy: var(--color-secondary-500, #0B0C6B); --hw-red: var(--color-primary-600, #dd2c00); }
 
-/* Intro: navy title with a short red-orange rule underneath */
-.hw .rp-intro { border-bottom: 2px solid var(--hw-navy); }
-.hw .rp-intro-title { font-size: 1.9rem; color: var(--hw-navy); }
-.hw .rp-intro-title::after {
-  content: ""; display: block; width: 3.5rem; height: 4px; margin-top: 0.55rem; border-radius: 2px; background: var(--hw-red);
-}
 .hw .rp-intro-lede { font-size: 1.02rem; max-width: none; }
+/* Intro with a byline (URV landing): tighter gap above the rule */
+.hw .rp-intro:has(.rp-authors) { padding-bottom: 0.9rem; }
+.hw .rp-intro .rp-authors { margin: 0.4rem 0 0; }
 
-/* Section headings: navy text, red-orange underline */
-.hw .rp-section { font-size: 1.3rem; margin-top: 2rem; color: var(--hw-navy); border-bottom: 2px solid var(--hw-red); }
-.dark .hw .rp-section { border-color: var(--hw-red); }
+/* Section headings: smaller than on research and teaching */
+.hw .rp-section { font-size: 1.3rem; margin-top: 2rem; }
 .hw:not(.tp) .rp-title { font-size: 1.1rem; }
 .hw.tp .rp-title a { color: var(--hw-navy); }
 .hw.tp .rp-title a:hover { color: var(--hw-red); }
@@ -493,6 +491,19 @@ header nav a {
 .hw-facts li + li { font-weight: 400; }
 .hw-text { margin: 0.9rem 0 0.7rem; line-height: 1.6; }
 
+/* Plain bulleted list (no summary box), e.g. Contacts */
+.hw-list { list-style: disc; margin: 0.8rem 0 0; padding-left: 1.3rem; line-height: 1.6; }
+.hw-list li + li { margin-top: 0.35rem; }
+.hw-list li::marker { color: var(--hw-red); }
+.hw-list ul { list-style: circle; margin: 0.3rem 0 0; padding-left: 1.3rem; }
+.hw-list a { color: var(--hw-red); font-weight: 500; }
+.hw-list a:hover { text-decoration: underline; }
+
+/* Landing intro text (paragraph + bullets): a bit larger, bullets close under the paragraph */
+.hw-lead { font-size: 1.02rem; }
+p.hw-lead { margin-bottom: 0.2rem; }
+ul.hw-lead { margin-top: 0.2rem; }
+
 /* Subsections inside a section (e.g. New Hires): navy, smaller than .rp-section */
 .hw-sub { font-family: var(--hb-font-heading); font-size: 1.08rem; font-weight: 700; color: var(--hw-navy); margin: 1.4rem 0 0.4rem; }
 
@@ -513,14 +524,14 @@ header nav a {
 
 /* Numbered steps: red-orange number discs */
 .hw-steps { list-style: none; counter-reset: hw-step; margin: 1rem 0 0; padding: 0; line-height: 1.6; }
-.hw-steps li { counter-increment: hw-step; position: relative; padding-left: 2.3rem; min-height: 1.6rem; }
-.hw-steps li + li { margin-top: 0.6rem; }
-.hw-steps li::before {
+.hw-steps > li { counter-increment: hw-step; position: relative; padding-left: 2.3rem; min-height: 1.6rem; }
+.hw-steps > li + li { margin-top: 0.6rem; }
+.hw-steps > li::before {
   content: counter(hw-step); position: absolute; left: 0; top: 0;
   width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center;
   background: var(--hw-red); color: #fff; font-size: 0.8rem; font-weight: 700;
 }
-.dark .hw-steps li::before { color: #0b1020; }
+.dark .hw-steps > li::before { color: #0b1020; }
 
 .hw-note { margin: 1.75rem 0 0; font-size: 0.82rem; font-style: italic; color: var(--color-neutral-600); }
 .dark .hw-note { color: var(--color-neutral-400); }
