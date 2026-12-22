@@ -19,6 +19,12 @@
 [context.branch-deploy]
   command = "pnpm install --no-frozen-lockfile && node scripts/urv-bundle.mjs unpack && hugo --gc --minify -b $DEPLOY_PRIME_URL && pnpm run pagefind && pnpm run protect"
 
+# Old Spanish expenses guide, now part of the funding page.
+[[redirects]]
+  from = "/es/urv/expenses/*"
+  to = "/es/urv/funding/"
+  status = 301
+
 [[plugins]]
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
