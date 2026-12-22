@@ -142,6 +142,17 @@ ${ground()}
 <g fill="${W}">${[128, 166, 204, 242].map((x) => `<rect x="${x}" y="148" width="22" height="80" rx="3"/>`).join("")}</g>
 <rect x="100" y="230" width="200" height="16" rx="4" fill="${W}"/>` };
 
+// Seminars: a presentation screen with a chart, a speaker and the audience.
+pics.seminars = { title: "A speaker presenting to an audience", body: `
+${ground()}
+<rect x="96" y="62" width="156" height="108" rx="10" fill="${W}"/>
+<path d="M116,146 L150,118 L180,130 L228,86" fill="none" stroke="${BG}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="${TINT}"><rect x="116" y="78" width="60" height="8" rx="4"/><rect x="116" y="94" width="40" height="6" rx="3"/></g>
+<circle cx="290" cy="118" r="18" fill="${W}"/>
+<path d="M262,190 Q262,144 290,144 Q318,144 318,190 Z" fill="${W}"/>
+<path d="M256,176 H324 L314,246 H266 Z" fill="${TINT}"/>
+<g fill="${W}">${[112, 166, 220].map((x) => `<circle cx="${x}" cy="206" r="13"/><path d="M${x - 21},249 Q${x - 21},224 ${x},224 Q${x + 21},224 ${x + 21},249 Z"/>`).join("")}</g>` };
+
 const card = ({ title, body }) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="${title}">
 <title>${title}</title>
 <rect width="400" height="300" fill="${BG}"/>
